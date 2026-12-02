@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Methods and Usage - Yuvraj</title>
+    <link rel="stylesheet" href="11.css">
+    <style>
+        body::before {
+            content: "yuvraj";
+            position: fixed;
+            top: 40%;
+            left: 30%;
+            font-size: 100px;
+            color: purple;
+            opacity: 0.15;
+            z-index: -1;
+            pointer-events: none;
+        }
+        body {
+            font-family: Arial;
+            background-color: #F3E8FF;
+        }
+        h2 {
+            color: #4C1D95;
+        }
+        .box {
+            background-color: #B8F2E6;
+            padding: 5px;
+        }
+        #special {
+            color: #D6336C;
+        }
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            body {
+                background-color: #F3E8FF;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align:center; color:navy;">
+        CSS Methods and Usage
+    </h1>
+    <p style="text-align:center;">
+        A simple guide to using CSS in HTML webpages.
+    </p>
+    <hr>
+    <h2>1. Inline CSS</h2>
+    <p>
+        Inline CSS is written inside an HTML tag using the style attribute.
+        It is used to style a particular element.
+    </p>
+    <p style="color:green; font-size:18px;">
+        This text uses inline CSS.
+    </p>
+    <h2>2. Internal CSS</h2>
+    <p>
+        Internal CSS is written inside the &lt;style&gt; tag in the head
+        section. It can style multiple elements on the same webpage.
+    </p>
+    <p class="box">
+        This paragraph uses internal CSS through a class selector.
+    </p>
+    <h2>3. External CSS</h2>
+    <p>
+        External CSS is written in a separate .css file and connected
+        using the &lt;link&gt; tag.
+    </p>
+    <p class="external">
+        This text is styled using an external CSS file.
+    </p>
+    <h2>4. CSS Selectors</h2>
+    <p>
+        Element selector: selects tags such as p and h1.
+    </p>
+    <p class="box">
+        Class selector: uses a dot (.) to style elements with the same class.
+    </p>
+    <p id="special">
+        ID selector: uses # to style a particular element.
+    </p>
+    <h2>5. Colors and Units</h2>
+    <p class="color">
+        Colors can be written using names, HEX codes or RGB values.
+    </p>
+    <p>
+        px is a fixed unit, % is relative, em depends on the current font size
+        and rem depends on the root font size.
+    </p>
+    <h2>6. Typography and Text Styling</h2>
+    <p class="font">
+        Font-family changes the font and font-size changes its size.
+    </p>
+    <p>
+        <b>Bold</b>, <i>Italic</i>, <u>Underline</u> and
+        <s>Strikethrough</s> are used for text formatting.
+    </p>
+    <p class="align">
+        Text alignment can be left, center or right.
+    </p>
+    <hr>
+    <p style="text-align:center;">
+        HTML creates the structure and CSS styles the webpage.
+    </p>
+</body>
+</html>

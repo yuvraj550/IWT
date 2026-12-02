@@ -1,0 +1,210 @@
+PROGRAM:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - 2-Page Comprehensive College Portal</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; color: #1e293b; line-height: 1.4; }
+        
+        /* Two-Page Container Setup for Clean Pagination */
+        .page-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #f1f5f9;
+        }
+        
+        .page {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-radius: 6px;
+            min-height: 1056px; /* Standard A4 / Letter height ratio */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        header { background: linear-gradient(135deg, #004080, #002b5c); color: white; padding: 20px; text-align: center; border-radius: 6px 6px 0 0; margin: -30px -30px 20px -30px; }
+        header h1 { font-size: 2rem; margin-bottom: 4px; }
+        header p { font-size: 0.95rem; color: #cbd5e1; }
+
+        nav { background-color: #0f172a; padding: 10px; text-align: center; border-radius: 4px; margin-bottom: 20px; }
+        nav a { color: white; text-decoration: none; margin: 0 12px; font-weight: bold; font-size: 0.85rem; }
+        nav a:hover { text-decoration: underline; color: #38bdf8; }
+
+        section { margin-bottom: 15px; background: #f8fafc; padding: 15px; border-radius: 6px; border-left: 4px solid #004080; border: 1px solid #e2e8f0; }
+        h2 { color: #004080; margin-bottom: 8px; font-size: 1.2rem; border-bottom: 2px solid #cbd5e1; padding-bottom: 4px; }
+        p { font-size: 0.88rem; margin-bottom: 6px; color: #334155; }
+        ul { margin-left: 18px; margin-bottom: 6px; }
+        li { margin-bottom: 4px; font-size: 0.88rem; color: #334155; }
+
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        
+        .btn { background-color: #0284c7; color: white; padding: 6px 14px; border: none; border-radius: 4px; cursor: pointer; font-size: 0.82rem; font-weight: bold; }
+        .btn:hover { background-color: #0369a1; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.85rem; }
+        th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; }
+        th { background-color: #e2e8f0; color: #004080; }
+
+        footer { background-color: #0f172a; color: white; text-align: center; padding: 12px; margin: 20px -30px -30px -30px; font-size: 0.8rem; border-radius: 0 0 6px 6px; }
+        .footer-links { list-style: none; display: flex; justify-content: center; gap: 15px; margin-top: 4px; }
+        .footer-links a { color: #94a3b8; text-decoration: none; }
+        .footer-links a:hover { color: white; }
+
+        @media print {
+            body { background: white; }
+            .page { box-shadow: none; margin: 0; page-break-after: always; min-height: 100vh; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+
+    <!-- ================= PAGE 1 ================= -->
+    <div class="page">
+        <div>
+            <header>
+                <h1>CampusConnect College Portal</h1>
+                <p>Your comprehensive gateway to academic excellence, announcements, and student events</p>
+            </header>
+
+            <nav aria-label="Main Navigation">
+                <a href="#home">Home</a>
+                <a href="#announcements">Announcements</a>
+                <a href="#events">Campus Events</a>
+                <a href="#courses">Programs</a>
+                <a href="#admissions">Admissions</a>
+            </nav>
+
+            <section id="home">
+                <h2>Welcome Students, Faculty & Parents</h2>
+                <p>Access your semester schedules, check continuous assessment grades, explore real-time campus announcements, track attendance percentages, and stay connected with your department all in a single centralized academic dashboard.</p>
+                <button class="btn" onclick="alert('Welcome to your secure portal dashboard!')">Access Student Dashboard</button>
+            </section>
+
+            <div class="grid-2">
+                <section id="announcements">
+                    <h2>Latest Announcements</h2>
+                    <p><strong>Mid-Term Exams:</strong> Spring 2026 session exams commence March 15th. Check individual student portals for room allocations.</p>
+                    <p style="margin-top: 6px;"><strong>Library Hours:</strong> Central library remains open 24/7 during project submission week.</p>
+                </section>
+
+                <section id="events">
+                    <h2>Upcoming Campus Events</h2>
+                    <p><strong>Annual TechFest 2026:</strong> April 10th featuring coding hackathons, AI exhibits, and tech talks.</p>
+                    <p style="margin-top: 6px;"><strong>Cultural Music Night:</strong> DJ performances and live showcases at the open-air theatre.</p>
+                </section>
+            </div>
+
+            <section id="detailedevents" style="margin-top: 10px;">
+                <h2>Special Workshops & Club Schedule</h2>
+                <table>
+                    <tr>
+                        <th>Event Name</th>
+                        <th>Category</th>
+                        <th>Date & Time</th>
+                        <th>Venue</th>
+                    </tr>
+                    <tr>
+                        <td>AI & ML Masterclass</td>
+                        <td>CS Society</td>
+                        <td>April 18 (10:00 AM)</td>
+                        <td>Auditorium A</td>
+                    </tr>
+                    <tr>
+                        <td>Inter-College Debate</td>
+                        <td>Debating Club</td>
+                        <td>April 22 (02:00 PM)</td>
+                        <td>Seminar Hall 2</td>
+                    </tr>
+                    <tr>
+                        <td>Startup Pitching Bootcamp</td>
+                        <td>E-Cell</td>
+                        <td>May 02 (11:00 AM)</td>
+                        <td>Incubation Center</td>
+                    </tr>
+                </table>
+            </section>
+        </div>
+        <footer>
+            <p>&copy; 2026 CampusConnect College. All rights reserved. | Page 1 of 2</p>
+        </footer>
+    </div>
+
+    <!-- ================= PAGE 2 ================= -->
+    <div class="page">
+        <div>
+            <section id="courses" style="margin-top: 10px;">
+                <h2>Popular Academic Programs & Curriculum Overview</h2>
+                <ul>
+                    <li><strong>B.Tech - Computer Science & Engineering:</strong> Advanced software engineering, AI, cloud architecture, and web development.</li>
+                    <li><strong>Bachelor of Business Administration (BBA):</strong> Corporate management, financial analytics, and entrepreneurial strategy.</li>
+                    <li><strong>Bachelor of Engineering (B.E.):</strong> Core mechanical, electrical, mechatronics, and civil infrastructure systems.</li>
+                    <li><strong>Master of Computer Applications (MCA):</strong> Enterprise software solutions, cyber security, and data mining.</li>
+                </ul>
+            </section>
+            <section id="services">
+                <h2>Campus Facilities & Student Services</h2>
+                <div class="grid-2">
+                    <div>
+                        <p><strong>Hostel Accommodation:</strong> Fully air-conditioned and Wi-Fi-enabled campus residential blocks with 24/7 security and medical care.</p>
+                    </div>
+                    <div>
+                        <p><strong>Sports Complex:</strong> State-of-the-art indoor/outdoor arenas including swimming pools and fully equipped gymnasiums.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="placements">
+                <h2>Placement Highlights & Career Support</h2>
+                <p>Our dedicated Department of Career Services connects students with top multinational tech and corporate recruiters.</p>
+                <table>
+                    <tr>
+                        <th>Recruiting Sector</th>
+                        <th>Top Hiring Partners</th>
+                        <th>Average Package</th>
+                    </tr>
+                    <tr>
+                        <td>Software & IT</td>
+                        <td>Google, Microsoft, Amazon, Infosys</td>
+                        <td>₹12 - ₹24 LPA</td>
+                    </tr>
+                    <tr>
+                        <td>Core Engineering</td>
+                        <td>L&T, Tata Motors, Siemens</td>
+                        <td>₹8 - ₹14 LPA</td>
+                    </tr>
+                    <tr>
+                        <td>Finance & Mgmt</td>
+                        <td>Deloitte, EY, KPMG, HDFC Bank</td>
+                        <td>₹7 - ₹12 LPA</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="admissions">
+                <h2>Admissions Open for Academic Session 2026</h2>
+                <p>Applications for the upcoming semester are now live. Submit your academic documents and secure your future with our institution today.</p>
+                <button class="btn" onclick="alert('Redirecting to official admission application form...')">Apply Now Online</button>
+            </section>
+        </div>
+        <footer>
+            <p> 2026 CampusConnect College. All rights reserved. | Page 2 of 2</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Registrar Office</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </footer>
+    </div>
+</div>
+
+</body>
+</html>

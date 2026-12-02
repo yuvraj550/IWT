@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - College Portal</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:Arial,sans-serif;background:#f4f7f6;color:#222;line-height:1.4}
+        .container{max-width:900px;margin:0 auto}
+        .page{background:#fff;padding:22px;margin-bottom:15px;box-shadow:0 3px 6px rgba(0,0,0,0.08);border-radius:6px;min-height:1056px;display:flex;flex-direction:column;justify-content:space-between}
+        .skip-link{position:absolute;top:-40px;left:0;background:#002b5c;color:#fff;padding:8px;z-index:1000;text-decoration:none}
+        .skip-link:focus{top:0}
+        a:focus,button:focus,input:focus,textarea:focus{outline:3px solid #ffbf47;outline-offset:2px}
+        header{background:#004080;color:#fff;padding:15px;text-align:center;border-radius:6px 6px 0 0;margin:-22px -22px 12px -22px}
+        header h1{font-size:1.5rem;margin-bottom:2px}
+        header p{font-size:0.85rem;color:#d0e1fd}
+        nav{background:#002b5c;padding:6px;text-align:center;position:sticky;top:0;z-index:100;border-radius:4px;margin-bottom:12px}
+        nav a{color:#fff;text-decoration:none;margin:0 8px;font-weight:bold;font-size:0.8rem;padding:3px 6px;border-radius:4px}
+        nav a:hover,nav a[aria-current="page"]{background:#004080;text-decoration:underline}
+        section{background:#fdfdfd;padding:12px 14px;margin-bottom:10px;border-radius:6px;border:1px solid #e0e0e0;border-left:4px solid #004080}
+        h2{color:#004080;margin-top:0;border-bottom:2px solid #e0e0e0;padding-bottom:3px;font-size:1.05rem}
+        p,li{font-size:0.82rem;color:#333}
+        ul{margin-left:15px;margin-bottom:3px}
+        li{margin-bottom:2px}
+        .btn{background:#007bff;color:#fff;padding:5px 12px;border:none;border-radius:4px;cursor:pointer;font-size:0.8rem;font-weight:bold}
+        .btn:hover{background:#0056b3}
+        .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+        .card{background:#f9f9f9;padding:8px;border-left:3px solid #004080;border-radius:4px;border:1px solid #e2e8f0}
+        .card h3{font-size:0.85rem;color:#002b5c;margin-bottom:2px}
+        .card p{font-size:0.75rem}
+        table{width:100%;border-collapse:collapse;margin-top:5px;font-size:0.8rem}
+        th,td{border:1px solid #cbd5e1;padding:4px 6px;text-align:left}
+        th{background:#f1f5f9;color:#004080}
+        .form-group{margin-bottom:6px}
+        label{display:block;font-weight:bold;margin-bottom:2px;font-size:0.78rem}
+        input,textarea{width:100%;padding:5px;border:1px solid #555;border-radius:4px;font-size:0.8rem}
+        textarea{height:40px;resize:none}
+        footer{background:#333;color:#fff;text-align:center;padding:8px;margin:12px -22px -22px -22px;font-size:0.75rem;border-radius:0 0 6px 6px}
+        @media print{body{background:#fff}.page{box-shadow:none;margin:0;page-break-after:always;min-height:100vh}}
+    </style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div class="container">
+
+    <!-- ================= PAGE 1 ================= -->
+    <div class="page">
+        <div>
+            <header>
+                <h1>CampusConnect College Portal</h1>
+                <p>Your comprehensive gateway to academic resources, notices, and campus life</p>
+            </header>
+
+            <nav aria-label="Main Navigation">
+                <a href="#home" aria-current="page">Home</a>
+                <a href="#notices">Notices</a>
+                <a href="#courses">Courses</a>
+                <a href="#events">Events</a>
+                <a href="#admissions">Admissions</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <main id="main-content">
+                <section id="home">
+                    <h2>Welcome Students & Faculty</h2>
+                    <p>Access your timetables, check continuous assessment grades, explore real-time campus notices, and stay connected with your department all in a single centralized dashboard.</p>
+                    <button class="btn" onclick="alert('Welcome to your portal dashboard!')">View Dashboard</button>
+                </section>
+                
+                <section id="notices">
+                    <h2>Official Notice Board</h2>
+                    <ul>
+                        <li><strong>Mid-Term Examinations:</strong> Schedule for upcoming Spring 2026 semester examinations has been published on portal. [Date: Oct 25]</li>
+                        <li><strong>Annual TechFest 2026:</strong> Registrations for coding marathons, AI exhibitions, and robotics competitions are live. [Deadline: Nov 05]</li>
+                        <li><strong>Library Extended Hours:</strong> Central library will remain accessible 24/7 during upcoming project submission week. [Notice ID: #492]</li>
+                    </ul>
+                </section>
+                
+                <section id="courses">
+                    <h2>Popular Academic Programs</h2>
+                    <ul>
+                        <li><strong>B.Tech Computer Science & Engineering:</strong> Software engineering, AI algorithms, cloud architecture, and web development.</li>
+                        <li><strong>Bachelor of Business Administration (BBA):</strong> Corporate management, financial analytics, digital marketing, and strategy.</li>
+
+                        <li><strong>Master of Computer Applications (MCA):</strong> Advanced database systems, enterprise cybersecurity, and data mining applications.</li>
+                    </ul>
+                </section>
+
+                <section id="events">
+                    <h2>Upcoming Campus Events & Activities</h2>
+                    <ul>
+                        <li><strong>AI & ML Masterclass:</strong> Industry expert seminar hosted by the Computer Science Society on April 18.</li>
+
+                        <li><strong>Inter-College Debate Championship:</strong> Annual literary showcase at Seminar Hall 2 on April 22.</li>
+                        <li><strong>Startup Pitching Bootcamp:</strong> Mentorship program by the Entrepreneurship Cell on May 02.</li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 CampusConnect College. All rights reserved. | Page 1 of 2</p>
+        </footer>
+    </div>
+
+    <!-- ================= PAGE 2 ================= -->
+    <div class="page">
+        <div>
+            <section id="facilities">
+                <h2>Campus Infrastructure & Facilities</h2>
+                <p>Explore the world-class facilities and student support centers available across campus:</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <h3>Central Library</h3>
+
+                        <p>Over 50,000 reference books & research journals.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Advanced Labs</h3>
+                        <p>High-performance workstations & licensed software.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Sports Complex</h3>
+                        <p>Indoor arenas, swimming pools, & gymnasiums.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="placements">
+                <h2>Placement & Career Statistics</h2>
+                <table>
+                    <tr>
+                        <th>Recruiting Sector</th>
+                        <th>Top Partner Companies</th>
+                        <th>Average Package</th>
+                    </tr>
+                    <tr>
+                        <td>Software & IT Services</td>
+                        <td>Google, Microsoft, Amazon, Infosys</td>
+                        <td>₹12 - ₹24 LPA</td>
+                    </tr>
+                    <tr>
+                        <td>Core Engineering</td>
+                        <td>L&T, Tata Motors, Siemens</td>
+                        <td>₹8 - ₹14 LPA</td>
+                    </tr>
+
+                </table>
+            </section>
+
+            <section id="testimonials">
+                <h2>Student Testimonials & Feedback</h2>
+                <ul>
+                    <li><em>"CampusConnect made tracking my academic attendance and exam schedules completely seamless!"</em> — Rahul S. (CSE, 3rd Year)</li>
+                    <li><em>"The placement support and faculty mentoring helped me land my dream internship at Microsoft."</em> — Priya M. (MCA, Final Year)</li>
+                </ul>
+            </section>
+            
+
+            <section id="admissions">
+                <h2>Admissions Open for Academic Session 2026</h2>
+                <p>Applications for the upcoming semester are now live. Submit your academic transcripts and entrance credentials to secure your place.</p>
+                <button class="btn" onclick="alert('Redirecting to online application form...')">Apply Now Online</button>
+            </section>
+            
+            <section id="contact">
+                <h2>Contact Administration</h2>
+                <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully.');">
+                    <div class="form-group">
+                        <label for="name">Your Full Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" placeholder="Type your query here..." required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="padding: 4px 10px; font-size: 0.78rem;">Send Message</button>
+                </form>
+            </section>
+        </div>
+	
+        <footer>
+            <p> 2026 CampusConnect College. All rights reserved. | Page 2 of 2</p>
+        </footer>
+    </div>
+
+</div>
+
+</body>
+</html>
+

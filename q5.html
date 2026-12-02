@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Online Registration Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 10px 15px;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.35;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        h1 {
+            font-size: 1.35rem;
+            margin: 0;
+            color: #1e3c72;
+        }
+        p {
+            font-size: 0.8rem;
+            margin: 3px 0;
+        }
+        .form-container {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .column {
+            flex: 1;
+            min-width: 270px;
+        }
+        fieldset {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 8px 12px;
+            background-color: #fff;
+            margin-bottom: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+        }
+        legend {
+            font-weight: bold;
+            color: #1e3c72;
+            font-size: 0.85rem;
+        }
+        label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #475569;
+        }
+        input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea {
+            width: 95%;
+            padding: 3px 6px;
+            margin-top: 1px;
+            margin-bottom: 4px;
+            font-size: 0.8rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+        }
+        textarea {
+            resize: none;
+            height: 32px;
+        }
+        .checkbox-group, .radio-group {
+            font-size: 0.78rem;
+            margin: 2px 0;
+        }
+        .button-group {
+            text-align: center;
+            margin-top: 4px;
+        }
+        button {
+            padding: 5px 14px;
+            font-size: 0.8rem;
+            background-color: #1e3c72;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0 4px;
+        }
+        button[type="reset"] {
+            background-color: #64748b;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.72rem;
+            margin-top: 6px;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 4px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Online Registration Portal</h1>
+        <p>Complete your official university registration, expanded personal profile, and comprehensive hostel & transport details below.</p>
+    </header>
+    <hr>
+    <main>
+        <form action="#" method="POST">
+            <div class="form-container">
+                <!-- Left Column: Personal Information & Emergency Contact -->
+                <div class="column">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <div>
+                            <label for="fullname">Full Name:</label>
+                            <input type="text" id="fullname" name="fullname" value="Yuvraj" required>
+                        </div>
+                        <div>
+                            <label for="fathername">Father's Name:</label>
+                            <input type="text" id="fathername" name="fathername" value="Mr. Rajesh Saini" required>
+                        </div>
+                        <div>
+                            <label for="mothername">Mother's Name:</label>
+                            <input type="text" id="mothername" name="mothername" value="Mrs. Sunita Saini" required>
+                        </div>
+                        <div>
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email" value="yuvraj0049.becse26@chitkara.edu" required>
+                        </div>
+                        <div>
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" value="+91 9876543210" required>
+                        </div>
+                        <div>
+                            <label for="altphone">Alternate Phone Number:</label>
+                            <input type="tel" id="altphone" name="altphone" value="+91 9123456789">
+                        </div>
+                        <div>
+                            <label for="dob">Date of Birth:</label>
+                            <input type="date" id="dob" name="dob" value="2005-04-29" required>
+                        </div>
+                        <div>
+                            <label for="nationality">Nationality & Religion:</label>
+                            <input type="text" id="nationality" name="nationality" value="Indian / Hindu">
+                        </div>
+                        <div>
+                            <label for="category">Category / Caste Group:</label>
+                            <select id="category" name="category">
+                                <option value="general" selected>General</option>
+                                <option value="obc">OBC</option>
+                                <option value="sc">SC</option>
+                                <option value="st">ST</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="bloodgroup">Blood Group:</label>
+                            <select id="bloodgroup" name="bloodgroup">
+                                <option value="apositive" selected>A+</option>
+                                <option value="bpositive">B+</option>
+                                <option value="opositive">O+</option>
+                                <option value="abpositive">AB+</option>
+                            </select>
+                        </div>
+                        <div class="radio-group">
+                            <label>Gender:</label><br>
+                            <input type="radio" id="male" name="gender" value="Male" checked>
+                            <label for="male" style="font-weight:normal;">Male</label>
+                            <input type="radio" id="female" name="gender" value="Female">
+                            <label for="female" style="font-weight:normal;">Female</label>
+                            <input type="radio" id="other" name="gender" value="Other">
+                            <label for="other" style="font-weight:normal;">Other</label>
+                        </div>
+                    </fieldset>
+                    <!-- Emergency Contact Section -->
+                    <fieldset>
+                        <legend>Emergency Contact Details</legend>
+                        <div>
+                            <label for="emergencyperson">Contact Person Name:</label>
+                            <input type="text" id="emergencyperson" name="emergencyperson" value="Mr. Rajesh Saini (Father)" required>
+                        </div>
+                        <div>
+                            <label for="emergencyphone">Emergency Phone Number:</label>
+                            <input type="tel" id="emergencyphone" name="emergencyphone" value="+91 9876543211" required>
+                        </div>
+                        <div>
+                            <label for="relation">Relationship with Student:</label>
+                            <input type="text" id="relation" name="relation" value="Father">
+                        </div>
+                    </fieldset>
+                </div>
+                <!-- Right Column: Academic Details & Detailed Hostel & Transport -->
+                <div class="column">
+                    <fieldset>
+                        <legend>Academic & Course Details</legend>
+                        <div>
+                            <label for="enrollment">University Roll Number / ID:</label>
+                            <input type="text" id="enrollment" name="enrollment" value="2610990049" required>
+                        </div>
+                        <div>
+                            <label for="course">Select Course Program:</label>
+                            <select id="course" name="course">
+                                <option value="bca">Bachelor of Computer Applications (BCA)</option>
+                                <option value="btech" selected>Bachelor of Technology (B.Tech - CSE)</option>
+                                <option value="mca">Master of Computer Applications (MCA)</option>
+                                <option value="mtech">Master of Technology (M.Tech)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="semester">Current Semester / Year:</label>
+                            <select id="semester" name="semester">
+                                <option value="1">1st Semester (1st Year)</option>
+                                <option value="2">2nd Semester (1st Year)</option>
+                                <option value="3" selected>3rd Semester (2nd Year)</option>
+                                <option value="4">4th Semester (2nd Year)</option>
+                                <option value="5">5th Semester (3rd Year)</option>
+                                <option value="6">6th Semester (3rd Year)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="batch">Batch / Section:</label>
+                            <input type="text" id="batch" name="batch" value="CSE-26">
+                        </div>
+                    </fieldset>
+                    <!-- Hostel & Transport Details -->
+                    <fieldset>
+                        <legend>Hostel & Transport Accommodation</legend>
+                        <div>
+                            <label for="accommodation">Accommodation Type:</label>
+                            <select id="accommodation" name="accommodation">
+                                <option value="hosteler" selected>Hosteler</option>
+                                <option value="day-scholar">Day Scholar</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="hostelname">Hostel Block Name (If Hosteler):</label>
+                            <input type="text" id="hostelname" name="hostelname" value="Newton Block (Boys Hostel)">
+                        </div>
+                        <div>
+                            <label for="roomno">Room Number:</label>
+                            <input type="text" id="roomno" name="roomno" value="H-304">
+                        </div>
+                        <div>
+                            <label for="transportopt">Transport Opted (If Day Scholar):</label>
+                            <input type="text" id="transportopt" name="transportopt" value="University Bus Route #12 (Ludhiana)">
+                        </div>
+                    </fieldset>
+                    <!-- Permanent Address Section -->
+                    <fieldset>
+                        <legend>Permanent Address</legend>
+                        <div>
+                            <label for="address">Residential Address:</label>
+                            <textarea id="address" name="address">Model Town, Near Central Market, Ludhiana, Punjab - 141002</textarea>
+                        </div>
+                    </fieldset>
+                </div>
+            </div>
+
+            <!-- Submission Actions -->
+            <div class="button-group">
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <p>2026 University Student Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+

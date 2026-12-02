@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information - Two-Column Layout</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 15px auto;
+            max-width: 1200px;
+            padding: 0 15px;
+            background-color: #f4f7f6;
+            color: #333333;
+            line-height: 1.5;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 1rem;
+            color: #d0d7de;
+        }
+        nav {
+            background-color: #20232a;
+            padding: 10px;
+            text-align: center;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            color: #61dafb;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            font-size: 0.88rem;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        /* Two-column container setup */
+        .container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .column {
+            flex: 1;
+            min-width: 320px;
+        }
+        section {
+            background-color: #ffffff;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-left: 5px solid #2a5298;
+        }
+        h2 {
+            margin-top: 0;
+            color: #1e3c72;
+            font-size: 1.25rem;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        th, td {
+            border: 1px solid #d0d7de;
+            padding: 8px 10px;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+        th {
+            background-color: #1e3c72;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f6f8fa;
+        }
+        ul, ol {
+            margin: 6px 0;
+            padding-left: 18px;
+        }
+        li {
+            margin-bottom: 4px;
+            font-size: 0.9rem;
+        }
+        footer {
+            background-color: #20232a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #61dafb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Course Information Portal</h1>
+        <p>Department of Computer Science and Engineering</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#details">Details</a>
+        <a href="#links">Links</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Two Column Layout Container -->
+    <div class="container">
+        
+        <!-- Left Column -->
+        <div class="column">
+            <!-- About the Course -->
+            <section id="about">
+                <h2>About the Course</h2>
+                <p>Computer Science and Engineering (CSE) is a comprehensive undergraduate program designed to bridge theoretical computation concepts with modern software engineering practices.</p>
+                <p>The curriculum equips students with deep expertise in programming paradigms, algorithm design, artificial intelligence, cloud computing, and secure computer networks through hands-on labs.</p>
+            </section>
+
+            <!-- Subjects Offered -->
+            <section id="subjects">
+                <h2>Subjects Offered</h2>
+                <ul>
+                    <li><strong>Programming & Development</strong>
+                        <ul>
+                            <li>C, C++, and Python Programming</li>
+                            <li>Object-Oriented Programming (Java)</li>
+                            <li>Advanced Data Structures</li>
+                        </ul>
+                    </li>
+                    <li><strong>Web Development</strong>
+                        <ul>
+                            <li>HTML5 Semantic Markup & CSS3</li>
+                            <li>JavaScript (ES6+) & DOM</li>
+                            <li>Full-Stack Frameworks</li>
+                        </ul>
+                    </li>
+                    <li><strong>Systems & Mathematics</strong>
+                        <ul>
+                            <li>Discrete Mathematics & Algebra</li>
+                            <li>Operating Systems & Networks</li>
+                            <li>Cyber Security Basics</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Useful Links -->
+            <section id="links">
+                <h2>Useful Links</h2>
+                <ul>
+                    <li><a href="https://www.chitkara.edu.in/" target="_blank">Chitkara University Portal</a></li>
+                    <li><a href="https://github.com/tbhsaksham2008/html-language" target="_blank">GitHub Repository</a></li>
+                    <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs Hub</a></li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Right Column -->
+        <div class="column">
+            <!-- Semester-wise Syllabus -->
+            <section id="syllabus">
+                <h2>Semester-wise Syllabus</h2>
+                <ol>
+                    <li><strong>First Semester</strong>
+                        <ol>
+                            <li>Computer Fundamentals</li>
+                            <li>Engineering Mathematics-I</li>
+                            <li>Programming in C (Lab)</li>
+                        </ol>
+                    </li>
+                    <li><strong>Second Semester</strong>
+                        <ol>
+                            <li>Data Structures & Algorithms</li>
+                            <li>Object-Oriented Programming (C++)</li>
+                            <li>Digital Logic Design</li>
+                        </ol>
+                    </li>
+                    <li><strong>Third Semester</strong>
+                        <ol>
+                            <li>Database Management Systems</li>
+                            <li>Internet & Web Technology</li>
+                            <li>Operating Systems</li>
+                        </ol>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- Course Details Table -->
+            <section id="details">
+                <h2>Course Details</h2>
+                <table border="1" cellpadding="6">
+                    <tr>
+                        <th>Course</th>
+                        <th>Duration</th>
+                        <th>Mode</th>
+                    </tr>
+                    <tr>
+                        <td>B.E. Computer Science</td>
+                        <td>4 Years</td>
+                        <td>Full-Time</td>
+                    </tr>
+                    <tr>
+                        <td>Web Development Track</td>
+                        <td>6 Months</td>
+                        <td>Online</td>
+                    </tr>
+                    <tr>
+                        <td>Data Science Specialization</td>
+                        <td>1 Year</td>
+                        <td>Blended</td>
+                    </tr>
+                </table>
+            </section>
+        </div>
+
+    </div>
+
+    <!-- Contact Information Footer -->
+    <footer id="contact">
+        <h2>Contact Information</h2>
+        <p><strong>Department:</strong> Computer Science and Engineering | <strong>Email:</strong> admissions@chitkara.edu.in</p>
+        <p>&copy; 2026 Department of Computer Science and Engineering. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+
+
+

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pilgrim Skincare</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    background: aliceblue;
+    font-family: Arial;
+    text-align: center;
+    margin: 20px;
+}
+h1, h2 { color: navy; }
+.heading {
+    background: lightblue;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.nav, footer {
+    background: steelblue;
+    padding: 15px;
+    color: white;
+}
+.nav { margin-bottom: 25px; }
+.nav a { color: white; text-decoration: none; margin: 20px; }
+.intro { margin: 25px; padding: 10px; }
+.product {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    height: 520px;
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid lightblue;
+}
+.image {
+    background: lightblue;
+    height: 300px;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+img { width: 100%; height: 100%; object-fit: cover; }
+.product .image img { object-fit: contain; background: white; }
+h2 { font-size: 20px; }
+p { color: black; }
+.price {
+    color: steelblue;
+    font-size: 20px;
+    font-weight: bold;
+}
+.label { color: steelblue; font-size: 14px; }
+button {
+    background: navy;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 5px;
+    border: none;
+}
+footer { margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="heading" id="home">
+    <h1>Pilgrim</h1>
+    <p>Skincare for every day</p>
+</div>
+<div class="nav">
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+</div>
+<div class="intro">
+    <h2>Discover Your Pilgrim Skincare Essentials</h2>
+    <p>Explore our everyday Pilgrim skincare products made to keep your skin fresh, soft and healthy.</p>
+</div>
+<h1 id="products">Our Pilgrim Products</h1>
+<div class="products">
+    <div class="product">
+        <div class="image">
+            <img src="https://discoverpilgrim.com/cdn/shop/files/1_e917d630-b191-450c-9cf5-719b35b7b5fa.jpg?v=1751367358" alt="Pilgrim Sunscreen">
+        </div>
+        <p class="label">BEST SELLER</p>
+        <h2>Pilgrim Sunscreen</h2>
+        <p>Protection from harmful sun rays</p>
+        <p class="price">Rs. 499</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="product">
+        <div class="image">
+            <img src="https://discoverpilgrim.com/cdn/shop/files/1_9d4d4501-54a6-481c-a7f8-21ab4ea741e8.jpg?v=1763037821" alt="Pilgrim Face Wash">
+        </div>
+        <p class="label">DAILY ESSENTIAL</p>
+        <h2>Pilgrim Face Wash</h2>
+        <p>Gentle cleansing for your skin</p>
+        <p class="price">Rs. 299</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="product">
+        <div class="image">
+            <img src="https://images-static.nykaa.com/media/catalog/product/4/5/45044418904482504143_1.jpg" alt="Pilgrim Lip Balm">
+        </div>
+        <p class="label">SKINCARE FAVOURITE</p>
+        <h2>Pilgrim Lip Balm</h2>
+        <p>Moisture and care for your lips</p>
+        <p class="price">Rs. 249</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="product">
+        <div class="image">
+            <img src="https://discoverpilgrim.com/cdn/shop/files/1.2_e9ded1b8-2dd4-4fa1-bfc7-b1efe3b2642b.jpg?v=1762865025" alt="Pilgrim Moisturizer">
+        </div>
+        <p class="label">DAILY HYDRATION</p>
+        <h2>Pilgrim Moisturizer</h2>
+        <p>Hydration for soft and smooth skin</p>
+        <p class="price">Rs. 399</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+<footer>
+    <p>Made by yuvraj</p>
+</footer>
+</body>
+</html>
+
+

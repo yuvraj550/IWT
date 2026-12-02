@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Chitkara News</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f7f6;
+}
+.header, .footer {
+    background: #13313c;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+.header { min-height: 10vh; }
+.header h1 { font-size: 4vw; }
+.nav {
+    background: #d97706;
+    padding: 1rem;
+    text-align: center;
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 1rem;
+}
+.nav a:hover { text-decoration: underline; }
+.container {
+    width: 90%;
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.main { flex: 3; min-width: 60%; }
+.sidebar {
+    flex: 1;
+    background: #e6f0ee;
+    border-left: 4px solid #0f766e;
+    padding: 1.5rem;
+}
+.featured, .card {
+    background: white;
+    border: 1px solid #d7e2e0;
+    padding: 1.5rem;
+}
+.featured { margin-bottom: 2rem; }
+.featured img, .card img {
+    width: 100%;
+    object-fit: cover;
+}
+.featured img { height: 32vh; }
+.card img { height: 165px; }
+.news {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.card { flex: 1 1 250px; }
+.featured h2, .card h2 { color: #13313c; }
+.sidebar h2 { color: #b45309; }
+.sidebar p {
+    border-bottom: 1px solid #c5d4d1;
+    padding-bottom: 1rem;
+}
+.footer { margin-top: 2rem; }
+/* Tablet */
+@media (max-width: 768px) {
+    .header h1 { font-size: 6vw; }
+    .container { width: 95%; }
+    .main, .sidebar { flex: 1 1 100%; }
+    .featured img { height: 28vh; }
+    .card img { height: 150px; }
+}
+/* Mobile */
+@media (max-width: 480px) {
+    .header { padding: 1rem; min-height: 20vh; }
+    .header h1 { font-size: 8vw; }
+    .nav a { margin: 0.4rem; font-size: 0.9rem; }
+    .container { margin: 1rem auto; gap: 1rem; }
+    .featured, .sidebar { padding: 1rem; }
+    .featured img { height: 24vh; }
+    .featured h2 { font-size: 1.5rem; }
+    .news { flex-direction: column; }
+    .card { width: 100%; }
+    .card img { height: 20vh; }
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <h1>The Chitkara News</h1>
+    <p>Your source for news at Chitkara</p>
+</div>
+<div class="nav">
+    <a href="#">Home</a>
+    <a href="#">World</a>
+    <a href="#">Technology</a>
+    <a href="#">Sports</a>
+</div>
+<div class="container">
+    <div class="main">
+        <div class="featured">
+            <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/infrastructure/cafeteria-pic02.webp" alt="Chitkara University campus building">
+            <h2>Today's Top Story</h2>
+            <p>Stay updated with the latest events and important developments happening around Chitkara.</p>
+        </div>
+
+        <div class="news">
+            <div class="card">
+                <img src="https://images.squarespace-cdn.com/content/v1/63d40fe2cbd65e16cb8098b6/0917d0ee-e084-4e2c-9a46-7d19509d5447/Screen%2BShot%2B2023-08-28%2Bat%2B12.51.34%2BPM.png" alt="Coding screen for technology event">
+                <h2>Technology</h2>
+                <p>New hackathons and workshops coming soon</p>
+            </div>
+
+            <div class="card">
+                <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/sports-events-thumb.webp" alt="Chitkara University outdoor basketball court">
+                <h2>Sports</h2>
+                <p>The Chitkara game event happening soon.</p>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar">
+        <h2>Trending News</h2>
+        <p>Chitkara to hold an intercollege hackathon</p>
+        <p>Important events this week</p>
+        <p>Latest sports tournament updates</p>
+    </div>
+</div>
+
+<div class="footer">
+    <p>Made by Yuvraj</p>
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information & Academic Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px auto;
+            max-width: 800px;
+            background-color: #f4f6f9;
+            color: #333;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1e3c72;
+            text-align: center;
+        }
+        fieldset {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 15px;
+            background-color: #fff;
+            margin-bottom: 15px;
+        }
+        legend {
+            font-weight: bold;
+            color: #1e3c72;
+            font-size: 1rem;
+        }
+        .form-row {
+            margin-bottom: 12px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .form-group {
+            flex: 1;
+            min-width: 220px;
+        }
+        label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 4px;
+        }
+        input[type="text"], input[type="number"], input[type="email"], select, textarea {
+            width: 100%;
+            padding: 6px 10px;
+            font-size: 0.9rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            background-color: #1e3c72;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #162c54;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Personal Information & Academic Form</h1>
+    <hr>  
+
+    <form>
+        <!-- Personal Details -->
+        <fieldset>
+            <legend>Personal Details</legend>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">First Name:</label> 
+                    <input type="text" id="name" value="Yuvraj" />
+                </div>
+                <div class="form-group">
+                    <label for="last_name">Last Name:</label> 
+                    <input type="text" id="last_name" value="Saini"/>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="age">Age:</label> 
+                    <input type="number" id="age" value="19">
+                </div>
+                <div class="form-group">
+                    <label for="Number">Mobile Number:</label> 
+                    <input type="number" placeholder="enter mobile number" id="Number" value="9876543210"/>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" checked> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                        <label><input type="radio" name="gender"> Other</label>
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Family Information -->
+        <fieldset>
+            <legend>Family Information</legend>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="father_name">Father's Name:</label> 
+                    <input type="text" id="father_name" value="Mr. Rajesh Saini"/>
+                </div>
+                <div class="form-group">
+                    <label for="father_number">Father's Mobile Number:</label> 
+                    <input type="number" placeholder="enter mobile number" id="father_number" value="9876543211"/>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="mother_name">Mother's Name:</label> 
+                    <input type="text" id="mother_name" value="Mrs. Sunita Saini"/>
+                </div>
+                <div class="form-group">
+                    <label for="mother_number">Mother's Mobile Number:</label> 
+                    <input type="number" placeholder="enter mobile number" id="mother_number" value="9876543212"/>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Address Information -->
+        <fieldset>
+            <legend>Address Details</legend>
+            <div class="form-row">
+                <div class="form-group" style="flex: 2;">
+                    <label for="Address">Address:</label> 
+                    <input type="text" id="Address" value="Chitkara University, Punjab"/> 
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="Pin_code">PIN Code:</label> 
+                    <input type="number" id="Pin_code" value="140401"/>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Academic Background -->
+        <fieldset>
+            <legend>Academic Background</legend>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="tenth_percentage">10th Percentage (%):</label> 
+                    <input type="number" id="tenth_percentage" value="92"/> 
+                </div>
+                <div class="form-group">
+                    <label for="twelfth_percentage">12th Percentage (%):</label> 
+                    <input type="number" id="twelfth_percentage" value="89"/>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Achievements & Extracurriculars -->
+        <fieldset>
+            <legend>Achievements & Extracurriculars</legend>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="Achievement">Key Achievements:</label>
+                    <textarea id="Achievement">Won National Coding Championship and Web Development Hackathons.</textarea>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Submit Button -->
+        <div class="button-container">
+            <button type="submit">Submit Form</button>
+        </div>
+    </form>
+
+</body>
+</html>
+

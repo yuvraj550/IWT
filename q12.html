@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuvraj | CSE &amp; Poetry</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --card: #fcfbf8;
+      --accent: #2f5d50;
+      --soft: #dce7e2;
+      --text: #1f2e29;
+      --muted: #4d635b;
+      --line: #cddad4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 20px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 18px 22px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    header p { font-size: 0.92rem; opacity: 0.92; margin-top: 4px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .span-2 { grid-column: span 2; }
+    h2 {
+      font-size: 1rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--soft);
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+    }
+    p, li { font-size: 0.88rem; color: var(--muted); }
+    p + p, ul + p, p + ul { margin-top: 6px; }
+    ul { padding-left: 16px; }
+    li + li { margin-top: 3px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .tags span {
+      background: var(--soft);
+      color: var(--accent);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .links { display: flex; gap: 8px; margin-top: 10px; }
+    .links a {
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: opacity 0.15s ease;
+    }
+    .links a:hover { opacity: 0.88; }
+    footer {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+      .span-2 { grid-column: span 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Yuvraj — 1st-Year CSE Core &amp; Poet</h1>
+      <p>Balancing computer science basics, late-evening music, and poetry.</p>
+    </header>
+
+    <main class="grid">
+      <section class="card span-2">
+        <h2>Who Am I</h2>
+        <p>I am Yuvraj, a first-year B.Tech CSE Core student learning to balance college lectures, coding labs, and creative life. I enjoy exploring how logic and technology work by day while keeping space for art and reflection by night.</p>
+        <p>After classes wrap up, you can usually find me winding down in a quiet corner with headphones on, music playing, and my diary open to write poetry and capture everyday thoughts.</p>
+      </section>
+
+      <section class="card">
+        <h2>Rainy Day Vibe</h2>
+        <p>Rain outside, hot coffee, a good mystery or crime thriller on the sofa, and my notebook.</p>
+      </section>
+
+      <section class="card">
+        <h2>Hobbies</h2>
+        <ul>
+          <li><strong>Poetry &amp; Journaling:</strong> Writing verses since age 13 and capturing late-night thoughts.</li>
+          <li><strong>Music &amp; Playlists:</strong> Curating chill late-evening tracks to unwind and think.</li>
+          <li><strong>Thriller Fiction:</strong> Getting lost in gripping crime mysteries and detective stories.</li>
+          <li><strong>Power Napping:</strong> Recharging anytime, anywhere between busy college days.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Sports &amp; Movement</h2>
+        <p>Staying active keeps my mind sharp after long hours of coding and lectures. I enjoy casual games with friends, evening walks to clear my head, and following big match days for the energy and teamwork.</p>
+        <div class="tags"><span>Team Spirit</span><span>Evening Walks</span><span>Active Mind</span></div>
+      </section>
+
+      <section class="card">
+        <h2>Career Goals</h2>
+        <p>Building a strong foundation in <strong>cybersecurity</strong>—learning how networks, systems, and ethical defense work—while staying open to software engineering and creative tech projects.</p>
+
+        <p>Aiming to earn hands-on experience through CTFs, labs, and real-world security builds.</p>
+        <div class="tags"><span>Cybersecurity</span><span>Networks</span><span>CTFs &amp; Labs</span></div>
+      </section>
+
+      <section class="card">
+        <h2>My Dream</h2>
+
+        <p>Publishing my own poetry book someday and holding a printed copy of my late-night verses in my hands.</p>
+      </section>
+
+      <section class="card span-2">
+        <h2>Poetry &amp; Inspiration</h2>
+        <p>I find visual ideas on Pinterest, share poems on Wattpad, and plan to build my own poetry website where readers can explore my verses in a calm, distraction-free space.</p>
+
+        <div class="links">
+          <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+          <a href="https://www.wattpad.com/" target="_blank" rel="noopener noreferrer">Wattpad</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>Made by Yuvraj</footer>
+  </div>
+</body>
+</html>
+

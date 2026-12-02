@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Computer Science and Engineering</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #222;
+            line-height: 1.4;
+            background-color: #fff;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        h1 {
+            margin-bottom: 5px;
+            color: #1e3c72;
+            font-size: 1.6rem;
+        }
+        header p {
+            font-size: 0.85rem;
+            color: #555;
+            margin: 0;
+        }
+        nav p {
+            text-align: center;
+            font-size: 0.85rem;
+            margin: 10px 0;
+        }
+        nav a {
+            color: #0066cc;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #1e3c72;
+            font-size: 1.15rem;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 3px;
+            margin-bottom: 8px;
+        }
+        h3 {
+            font-size: 1rem;
+            margin: 8px 0 4px 0;
+            color: #333;
+        }
+        p, li {
+            font-size: 0.88rem;
+            margin: 4px 0;
+        }
+        ul {
+            padding-left: 18px;
+            margin: 4px 0;
+        }
+        footer {
+            background-color: #f4f4f4;
+            padding: 10px;
+            text-align: center;
+            font-size: 0.82rem;
+            border-top: 1px solid #ddd;
+            margin-top: 20px;
+        }
+
+        /* 2-Page Print / Layout Pagination Rules */
+        .page-break {
+            page-break-before: always;
+        }
+
+        @media print {
+            nav {
+                display: none;
+            }
+            body {
+                margin: 10mm;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Department of Computer Science and Engineering</h1>
+        <p>Official Portal of Excellence in Education, Research, and Technical Innovation</p>
+        <hr>
+    </header>
+    
+    <main>
+        <!-- NAVIGATION -->
+        <section>
+            <h2>Quick Navigation</h2>
+            <nav>
+                <p>
+                    <a href="#about">About Department</a> | 
+                    <a href="#programs">Programs Offered</a> | 
+                    <a href="#faculty">Faculty Members</a> | 
+                    <a href="#labs">Laboratories</a> | 
+                    <a href="#achievements">Achievements</a> | 
+                    <a href="#notices">Announcements</a> | 
+                    <a href="#contact">Contact Us</a>
+                </p>
+            </nav>
+            <hr>
+        </section>
+
+        <!-- PAGE 1 CONTENT -->
+        <section id="about">
+            <h2>About The Department</h2>
+            <article>
+                <h3>Overview and Mission</h3>
+                <p>The Department of Computer Science and Engineering provides high-quality education in computing and IT. Our curriculum balances theoretical foundations with intensive practical applications. We foster innovation, critical thinking, and advanced problem-solving skills to prepare students for global technological challenges.</p>
+            </article>
+        </section>
+
+        <section id="programs">
+            <h2>Programs Offered</h2>
+            <article>
+                <h3>Undergraduate and Postgraduate Courses</h3>
+                <p><strong>B.Tech CSE</strong>: A 4-year program covering Data Structures, Algorithms, Operating Systems, Networks, Software Engineering, and Database Management.<br>
+                <strong>M.Tech CSE</strong>: A 2-year program focusing on Artificial Intelligence, Machine Learning, Cyber Security, Cloud Computing, and Big Data Analytics.<br>
+                <strong>Ph.D. Program</strong>: Doctoral research opportunities in Advanced Computing, Quantum Algorithms, and IoT.</p>
+            </article>
+        </section>
+
+        <section id="faculty">
+            <h2>Key Faculty Members</h2>
+            <article>
+                <h3>Professors Directory</h3>
+                <p><strong>Dr. John Doe</strong>: Professor & HOD (Specialization: AI & Machine Learning).<br>
+                <strong>Dr. Jane Smith</strong>: Associate Professor (Specialization: Big Data & Cloud Computing).<br>
+                <strong>Dr. Alex Lee</strong>: Assistant Professor (Specialization: Cyber Security & Cryptography).<br>
+                <strong>Dr. Emily Davis</strong>: Assistant Professor (Specialization: IoT & Embedded Systems).</p>
+            </article>
+        </section>
+
+        <section id="labs">
+            <h2>Departmental Laboratories</h2>
+            <article>
+                <h3>Infrastructure and Computing Facilities</h3>
+                <p><strong>Advanced Computing Lab</strong>: Equipped with high-end enterprise servers and workstations for parallel computing.<br>
+                <strong>AI & Robotics Lab</strong>: Features NVIDIA AGX Orin kits and robotic arms for computer vision research.</p>
+            </article>
+        </section>
+
+        <!-- FORCING PAGE 2 START FOR CLEAN TWO-PAGE LAYOUT -->
+        <div class="page-break"></div>
+
+        <!-- PAGE 2 CONTENT -->
+        <section id="achievements">
+            <h2>Department Achievements</h2>
+            <article>
+                <h3>Milestones and Recognition</h3>
+                <p><strong>Research Grants</strong>: Secured over $1.5 Million in government and industry-sponsored research projects.<br>
+                <strong>Placements</strong>: Achieved a 95% placement rate in top-tier global multinational IT corporations and product firms.</p>
+            </article>
+        </section>
+
+        <section id="notices">
+            <h2>Announcements and Notices (Expanded)</h2>
+            <p><strong>Notice 1: End-Semester Examinations</strong><br>
+            End-semester examinations begin next month. Clear all library and tuition dues promptly to avoid late fees and hall ticket withholding.</p>
+            
+            <p><strong>Notice 2: TechSprint 2026 Hackathon</strong><br>
+            TechSprint 2026 registrations are open now. Participate in hackathons and coding contests for cash prizes and industry recognition.</p>
+            
+            <p><strong>Notice 3: Campus Placement Drive</strong><br>
+            Campus placement drive featuring top-tier multinational IT corporations is scheduled for this Friday in the placement auditorium.</p>
+            
+            <p><strong>Notice 4: Guest Lecture on Artificial Intelligence</strong><br>
+            Guest lecture on Artificial Intelligence by Dr. Robert Stark will be held in Hall 3 on Wednesday at 10:00 AM sharp.</p>
+            
+            <p><strong>Notice 5: Library Book Return Extension</strong><br>
+            Library book return deadline is extended until the end of the current week without any late fines.</p>
+            
+            <p><strong>Notice 6: Annual Tech Magazine Submissions</strong><br>
+            Submissions for the annual college tech magazine are open. Send technical articles to the editorial board before Friday.</p>
+            
+            <p><strong>Notice 7: Mandatory Biometric Attendance</strong><br>
+            Mandatory biometric attendance check for undergraduate students starts from coming Monday morning.</p>
+            
+            <p><strong>Notice 8: Cloud Computing Workshop</strong><br>
+            Special workshop on Cloud Computing and DevOps practices organized by the department next weekend in Lab 1.</p>
+            
+            <p><strong>Notice 9: Sports Meet Registrations</strong><br>
+            Sports Meet registrations are open for athletics, football, basketball, and indoor gaming tournaments.</p>
+            
+            <p><strong>Notice 10: Alumni Meet 2026</strong><br>
+            Alumni Meet 2026 is officially scheduled for next month end. Register via the university portal.</p
+            <p><strong>Notice 11: International Research Symposium</strong><br>
+            Call for papers for the upcoming International

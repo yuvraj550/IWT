@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Craft &amp; Design Studio — Yuvraj</title>
+    <link rel="stylesheet" href="11.css">
+    <style>
+        body::before {
+            content: "yuvraj";
+            position: fixed;
+            top: 38%;
+            left: 24%;
+            font-size: 108px;
+            font-weight: bold;
+            letter-spacing: 12px;
+            color: #0f766e;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+        body {
+            margin: 0;
+            padding: 18px 14px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 48%, #ccfbf1 100%);
+            color: #1e293b;
+        }
+        .frame {
+            max-width: 840px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 14px;
+            padding: 22px 24px;
+            border: 2px solid #f59e0b;
+            box-shadow: 0 10px 24px rgba(15, 118, 110, 0.12);
+        }
+        h2 {
+            color: #0f766e;
+            font-size: 18px;
+            margin: 14px 0 6px 0;
+            padding-bottom: 3px;
+            border-bottom: 2px solid #99f6e4;
+        }
+        .soft-card {
+            background-color: #fffbeb;
+            border-left: 4px solid #d97706;
+            padding: 9px 12px;
+            border-radius: 6px;
+            margin: 6px 0;
+        }
+        .internal-tip {
+            background-color: #f0f9ff;
+            border-left: 4px solid #0284c7;
+            color: #0c4a6e;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin: 6px 0;
+            font-size: 0.96rem;
+        }
+        #spotlight {
+            background-color: #ffe4e6;
+            border-left: 4px solid #e11d48;
+            color: #9f1239;
+            padding: 9px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 6px 0;
+        }
+        .selector-note {
+            background-color: #faf5ff;
+            border-left: 4px solid #7c3aed;
+            color: #4c1d95;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin: 6px 0;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #cbd5e1;
+            margin: 12px 0;
+        }
+        p {
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <h1 style="text-align:center; color:#9a3412; margin:0; font-size:28px; letter-spacing:0.8px;">
+            CSS Craft &amp; Design Studio
+        </h1>
+        <p style="text-align:center; color:#0f766e; font-style:italic; margin:4px 0 10px 0;">
+            Layers, selectors, vibrant color palettes, units, and typography — created by Yuvraj.
+        </p>
+        <hr>
+        <h2>1. Inline Styling for Instant Accents</h2>
+        <p>
+            Inline CSS lives directly inside a tag's <code>style</code> attribute. It gives immediate control over a single element, such as testing a quick color highlight, custom padding, or urgent status text during layout design without editing external files.
+        </p>
+        <p>
+            Because inline styles attach to one specific element, they carry high specificity—helpful for small exceptions, though overusing them across many tags makes maintenance harder later.
+        </p>
+        <p style="color:#ffffff; background-color:#0d9488; padding:8px 12px; border-radius:6px; font-size:16px; font-weight:bold;">
+            Inline Highlight: Crisp teal banner styled directly via the inline style attribute.
+        </p>
+        <p style="color:#7c2d12; background-color:#ffedd5; padding:7px 12px; border-radius:6px; border:1px solid #fdba74; font-weight:bold;">
+            Second Inline Accent: Warm peach badge showing how one tag can get its own custom border and text tone.
+        </p>
+        <h2>2. Internal Stylesheets for Page-Specific Rules</h2>
+        <p>
+            An internal <code>&lt;style&gt;</code> block inside <code>&lt;head&gt;</code> groups rules tailored to this document, including the background gradient, Yuvraj watermark, card surfaces, and section borders.
+        </p>
+        <p>
+            Internal styles keep everything for a single standalone page self-contained while letting you write reusable classes and pseudo-elements for that document.
+        </p>
+        <div class="soft-card">
+            <p style="margin:0;">
+                Internal Card (.soft-card): Warm amber surface tint keeps supporting notes distinct while maintaining high contrast.
+            </p>
+        </div>
+        <div class="internal-tip">
+            Page-Only Rule (.internal-tip): Sky-blue callout box defined inside the head style block for this document's notes.
+        </div>
+        <h2>3. External Stylesheets for Reusable Design</h2>
+        <p>
+            Linking <code>11.css</code> via <code>&lt;link rel="stylesheet" href="11.css"&gt;</code> keeps shared typography, color classes, and link states organized across multiple pages so updates happen in one place.
+        </p>
+        <p>
+            When a site grows to several pages, editing a single external file updates buttons, color tokens, and text styles everywhere at once while keeping HTML clean and readable.
+        </p>
+        <p class="external-banner">
+            External Rule Demo (.external-banner): Styled from 11.css with rich indigo ink and sky-tinted fill.
+        </p>
+        <p class="external-badge">
+            Shared External Token (.external-badge): Another rule coming straight from 11.css for consistent badge styling.
+        </p>
+        <h2>4. Selectors: Universal, Tag, Class, ID &amp; Hover</h2>
+        <p>
+            Universal (<code>*</code>) and tag selectors set global defaults, class selectors (<code>.</code>) style repeatable components, ID selectors (<code>#</code>) target unique blocks, and <code>:hover</code> adds interactive feedback.
+        </p>
+        <p>
+            Combining selectors lets you stay precise: tag selectors affect every matching element, classes group shared patterns across many tags, and IDs identify a single standout element on the page.
+        </p>
+        <div id="spotlight">
+            ID Selector (#spotlight): Highlights critical rules with a rose-red border and bold crimson text.
+        </div>
+        <p class="selector-note">
+            Class &amp; Hover Combo: Classes like <code>.fancy-link</code> can pair with <code>:hover</code> so links change color and border when hovered.
+        </p>
+        <p>
+            Hover over <a href="https://developer.mozilla.org" target="_blank" class="fancy-link">MDN CSS Reference</a> to see the color and underline shift smoothly.
+        </p>
+        <h2>5. Attractive Color Formats &amp; Measurement Units</h2>
+        <p class="palette-hex">HEX (#c2410c): Deep burnt orange ideal for warm headings and callouts.</p>
+        <p class="palette-rgb">RGB (rgb(15, 118, 110)): Balanced deep teal mixing green and blue channels.</p>
+        <p class="palette-hsl">HSL (hsl(262, 83%, 48%)): Rich royal purple tuned cleanly by hue, saturation, and lightness.</p>
+        <p class="unit-showcase">
+            Units balance fixed precision and fluid scaling: <b>px</b> sets exact borders, <b>%</b> sizes containers relative to their parent, <b>em</b> scales relative to parent font size, and <b>rem</b> scales cleanly from the root font size.
+        </p>
+        <h2>6. Typography &amp; Text Formatting</h2>
+        <p class="editorial-font">
+            Pairing Georgia serif with comfortable line height makes longer explanations calm and legible, while balanced spacing prevents cramped lines.
+        </p>
+        <p>
+            Text formatting tags add clear hierarchy inside sentences: <strong>bold emphasis</strong>, <em>italic tone</em>, <u>underlined terms</u>, and <del>deprecated values</del>.
+        </p>
+        <p class="right-caption">
+            Right-aligned summary note positioned neatly along the right edge.
+        </p>
+        <hr>
+        <p style="text-align:center; color:#9a3412; font-weight:bold; font-size:14px; margin:0;">
+            HTML Structure • Vibrant CSS Styling • Crafted by Yuvraj
+        </p>
+    </div>
+</body>
+</html>
+
