@@ -1,0 +1,1 @@
+: To enhance the student registration form using required fields, input patterns, minimum and maximum lengths, email validation, and other suitable attributes

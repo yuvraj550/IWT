@@ -1,0 +1,1 @@
+To display course information using ordered lists, unordered lists, nested lists, tables, hyperlinks, and navigation links.

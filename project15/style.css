@@ -1,0 +1,14 @@
+
+div{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+}
+
+div:hover{
+    background-color: red;
+    color: white;
+}
+div:active{
+    background-color: chocolate;
+}

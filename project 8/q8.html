@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus hub for events, study tracks, clubs, and student suggestions.">
+    <title>Campus Hub | Chitkara University</title>
+    <link rel="icon" href="chitkara.jpeg" type="image/jpeg">
+</head>
+<body bgcolor="honeydew">
+
+    <header>
+        <table width="100%" bgcolor="darkgreen" cellpadding="12" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <h1><font color="khaki">CHITKARA UNIVERSITY</font></h1>
+                    <h2><font color="white">Campus Hub</font></h2>
+                    <p><font color="lightgreen">Events, study tracks, clubs, and campus updates in one place</font></p>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <nav>
+        <table width="100%" bgcolor="seagreen" cellpadding="10" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <a href="#overview"><font color="white"><b>Overview</b></font></a> &nbsp;|&nbsp;
+                    <a href="#updates"><font color="white"><b>Campus Buzz</b></font></a> &nbsp;|&nbsp;
+                    <a href="#tracks"><font color="white"><b>Study Tracks</b></font></a> &nbsp;|&nbsp;
+                    <a href="#suggestions"><font color="white"><b>Suggestions</b></font></a>
+                </td>
+            </tr>
+        </table>
+    </nav>
+
+    <hr color="darkgoldenrod" size="3">
+
+    <main>
+        <section id="overview">
+            <h2><font color="darkgreen">Hello, Explorer!</font></h2>
+            <p><font color="darkslategray">Stay on top of workshops, semester modules, and campus life without missing a beat.</font></p>
+        </section>
+
+        <hr color="darkgoldenrod">
+
+        <section id="updates">
+            <h2><font color="darkgreen">Campus Buzz</font></h2>
+            <ul>
+                <li><font color="darkslategray">Coding &amp; Robotics Club hackathon registrations close this Friday.</font></li>
+                <li><font color="darkslategray">Library extended hours are active during project week.</font></li>
+                <li><font color="darkslategray">Lab group pairings have been posted on the notice board.</font></li>
+            </ul>
+            <button type="button" onclick="alert('All current campus events and notices are listed above.')">
+                <font color="darkgreen"><b>Check Event Highlights</b></font>
+            </button>
+        </section>
+
+        <hr color="darkgoldenrod">
+
+        <section id="tracks">
+            <h2><font color="darkgreen">Study Tracks</font></h2>
+            <p><font color="darkslategray">Key modules and electives lined up for this term:</font></p>
+            <ul>
+                <li><font color="darkslategray">Data Structures &amp; Algorithms</font></li>
+                <li><font color="darkslategray">Front-End Web Design</font></li>
+                <li><font color="darkslategray">Discrete Mathematics</font></li>
+                <li><font color="darkslategray">Database Management Systems</font></li>
+            </ul>
+            <button type="button" onclick="alert('Syllabus outlines and lab schedules will appear here.')">
+                <font color="darkgreen"><b>Explore Modules</b></font>
+            </button>
+        </section>
+        <hr color="darkgoldenrod">
+
+        <section id="suggestions">
+            <h2><font color="darkgreen">Suggestions &amp; Ideas</font></h2>
+            <p><font color="darkslategray">Have an idea for a workshop, club session, or portal improvement? Send it in.</font></p>
+            <form onsubmit="alert('Thank you! Your suggestion has been noted.'); return false;">
+                <font color="darkgreen"><b>Your Name:</b></font><br>
+                <input type="text" name="student_name" required>
+                <br><br>
+
+                <font color="darkgreen"><b>Your Idea or Feedback:</b></font><br>
+                <textarea name="suggestion" rows="4" cols="35" required></textarea>
+                <br><br>
+                <button type="submit"><font color="darkgreen"><b>Send Suggestion</b></font></button>
+            </form>
+        </section>
+    </main>
+    <hr color="darkgoldenrod" size="3">
+<footer>
+        <table width="100%" bgcolor="darkgreen" cellpadding="10" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <p><font color="khaki">Designed by Yuvraj | Chitkara University © 2026</font></p>
+                </td>
+            </tr>
+        </table>
+    </footer>
+
+</body>
+</html>
+

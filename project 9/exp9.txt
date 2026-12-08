@@ -1,0 +1,1 @@
+Aim: To improve a college/student webpage using semantic HTML elements, meaningful labels, alternative text, keyboard-friendly navigation, and appropriate accessibility attributes.	
